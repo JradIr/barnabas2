@@ -1,0 +1,127 @@
+/* Import font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* Base styles */
+body {
+  background-color: #0f172a; /* slate-950 */
+  color: #f1f5f9;           /* slate-100 */
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  border-color: #374151; /* slate-700 */
+}
+
+/* Components */
+.btn-primary {
+  background-color: #0d9488; /* teal-600 */
+  color: #fff;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+}
+.btn-primary:hover { background-color: #14b8a6; } /* teal-500 */
+.btn-primary:active { transform: scale(0.95); }
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background-color: #374151; /* slate-700 */
+  color: #fff;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+}
+.btn-secondary:hover { background-color: #4b5563; } /* slate-600 */
+.btn-secondary:active { transform: scale(0.95); }
+
+.btn-danger {
+  background-color: #dc2626; /* red-600 */
+  color: #fff;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+}
+.btn-danger:hover { background-color: #ef4444; } /* red-500 */
+.btn-danger:active { transform: scale(0.95); }
+
+.card {
+  background-color: rgba(30, 41, 59, 0.6); /* slate-800/60 */
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(51, 65, 85, 0.5); /* slate-700/50 */
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.input {
+  width: 100%;
+  background-color: #0f172a; /* slate-900 */
+  border: 1px solid #4b5563; /* slate-600 */
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  color: #f1f5f9; /* slate-100 */
+  transition: all 0.2s;
+}
+.input::placeholder { color: #94a3b8; } /* slate-400 */
+.input:focus {
+  outline: none;
+  border-color: transparent;
+  box-shadow: 0 0 0 2px #14b8a6; /* teal-500 ring */
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #d1d5db; /* slate-300 */
+  margin-bottom: 0.25rem;
+}
+
+/* Badges */
+.badge-pending {
+  background-color: rgba(234, 179, 8, 0.2); /* yellow-500/20 */
+  color: #facc15; /* yellow-400 */
+  border: 1px solid rgba(234, 179, 8, 0.3);
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.badge-confirmed {
+  background-color: rgba(20, 184, 166, 0.2); /* teal-500/20 */
+  color: #2dd4bf; /* teal-400 */
+  border: 1px solid rgba(20, 184, 166, 0.3);
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.badge-cancelled {
+  background-color: rgba(239, 68, 68, 0.2); /* red-500/20 */
+  color: #f87171; /* red-400 */
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.badge-completed {
+  background-color: rgba(59, 130, 246, 0.2); /* blue-500/20 */
+  color: #60a5fa; /* blue-400 */
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
